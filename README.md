@@ -7,4 +7,3 @@ I design products and build their front ends. Most of what I build now has AI in
   * [`tetherlog`](https://github.com/JennHull-builds/tetherlog): a capture app for neurodivergent brains, with an AI evening review whose output is checked against a schema. [Live](https://tetherlog-rouge.vercel.app).
   * [`nil-ds`](https://github.com/JennHull-builds/nil-ds): a token and component kit, 20 components, each with its own tests. [Showroom](https://nil-ds.vercel.app).
 * **Work and case studies:** [jenniferhull.co.za](https://jenniferhull.co.za/) · [LinkedIn](https://www.linkedin.com/in/jennifer-hull-26484235)
-* **Open to:** remote contract work, from South Africa (GMT+2), across EMEA and US hours.
